@@ -85,6 +85,6 @@ My goal is simple: write clean code, ship sub-second experiences (`< 0.8s`), and
 <h3 align="center">📈 Activity Graph</h3>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Helmi-Zaki-Athallah&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&area_color=1f6feb&hide_border=false&custom_title=Helmi%20Zaki%20Athallah's%20Contribution%20Graph" width="100%" alt="Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Helmi-Zaki-Athallah&theme=github_dark" width="100%" alt="Activity Graph" />
 </p>
 
